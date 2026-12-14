@@ -1,0 +1,23 @@
+[project]
+name = "mcp-client-and-server"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Siddharth", email = "siddharthsingh306401@gmail.com" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "langchain>=1.6.0",
+    "langchain-mcp-adapters>=0.3.2",
+    "langchain-openai>=1.8.10",
+    "python-dotenv>=1.2.4",
+    "streamlit>=1.68.0",
+]
+
+[project.scripts]
+mcp-client-and-server = "mcp_client_and_server:main"
+
+[build-system]
+requires = ["uv_build>=0.13.1,<0.14.0"]
+build-backend = "uv_build"
